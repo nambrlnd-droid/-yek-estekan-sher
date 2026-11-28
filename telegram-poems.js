@@ -19651,6 +19651,36 @@ const incoming=[
     ],
     "author": "رهی معیری",
     "body": "گفتند که نامحرمی و بوسه حرام است\nدل گفت که محرم تر از این عشق کدام است\nبوسیدم و لب دادم و آغوش کشیدم\nنامحرم من، محرمی و کار تمام است."
+  },
+  {
+    "id": "telegram-8028",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "وطواط",
+    "body": "چون بی تو گذشت\nبگذرد بی دگران."
+  },
+  {
+    "id": "telegram-8029",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "",
+    "body": "ترکیب سیگار، اورثینک و حرفای ناگفته می‌شه این چنل:\n@overthinking"
+  },
+  {
+    "id": "telegram-8031",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "حافظ",
+    "body": "جان به هوای کوی او\nخدمت تن نمی‌کند."
   }
 ];
 const norm=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}\u200c\u200e\u200fـ]/gu,'').toLowerCase();

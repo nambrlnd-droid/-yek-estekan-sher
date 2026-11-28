@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-11-28T14:17:47.901083+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 2427,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-11-28T21:47:48.874992+00:00",
+  "fetched_this_run": 958,
+  "archive_cursor": null,
+  "archive_pages_this_run": 47,
   "posts": [
     {
       "id": "1",
@@ -26959,6 +26959,42 @@
       "source_url": "https://t.me/Poemestic/8025",
       "status": "needs_review",
       "first_seen_at": "2026-11-28T14:14:18.611999+00:00"
+    },
+    {
+      "id": "8028",
+      "text": "چون بی تو گذشت\nبگذرد بی دگران.\n-وطواط.",
+      "author": "",
+      "date": "2026-11-28T14:58:02+00:00",
+      "source_url": "https://t.me/Poemestic/8028",
+      "status": "needs_review",
+      "first_seen_at": "2026-11-28T21:46:02.384165+00:00"
+    },
+    {
+      "id": "8029",
+      "text": "ترکیب سیگار، اورثینک و حرفای ناگفته می‌شه این چنل:\n@overthinking",
+      "author": "",
+      "date": "2026-11-28T20:06:18+00:00",
+      "source_url": "https://t.me/Poemestic/8029",
+      "status": "needs_review",
+      "first_seen_at": "2026-11-28T21:46:02.384165+00:00"
+    },
+    {
+      "id": "8030",
+      "text": "هی تکستاشو میخونم، هی یاد تو میوفتم.",
+      "author": "",
+      "date": "2026-11-28T20:13:48+00:00",
+      "source_url": "https://t.me/Poemestic/8030",
+      "status": "needs_review",
+      "first_seen_at": "2026-11-28T21:46:02.384165+00:00"
+    },
+    {
+      "id": "8031",
+      "text": "جان به هوای کوی او\nخدمت تن نمی‌کند.\n-حافظ.",
+      "author": "",
+      "date": "2026-11-28T20:25:52+00:00",
+      "source_url": "https://t.me/Poemestic/8031",
+      "status": "needs_review",
+      "first_seen_at": "2026-11-28T21:46:02.384165+00:00"
     }
   ]
 }
