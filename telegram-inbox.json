@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-11-29T11:03:19.529615+00:00",
-  "fetched_this_run": 960,
-  "archive_cursor": null,
-  "archive_pages_this_run": 47,
+  "updated_at": "2026-11-29T19:19:07.163888+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 2436,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -27004,6 +27004,33 @@
       "source_url": "https://t.me/Poemestic/8032",
       "status": "needs_review",
       "first_seen_at": "2026-11-29T11:01:27.836164+00:00"
+    },
+    {
+      "id": "8033",
+      "text": "من به بند تو اسیرم تو ز من بی‌خبری\nآفرین معرفت این است که ز من می‌گذری.\n-شهریار.",
+      "author": "",
+      "date": "2026-11-29T12:32:05+00:00",
+      "source_url": "https://t.me/Poemestic/8033",
+      "status": "needs_review",
+      "first_seen_at": "2026-11-29T19:15:11.713347+00:00"
+    },
+    {
+      "id": "8034",
+      "text": "گفت: از مادر بخوان گفتم: که مادر مهربان.\nگفت: یک چیز دگر گو گفتمش: آرام جان.\nگفت: دانی مهربان تر از همه عالم خداست؟\nگفتم: آری در وجود مادرم دیدم عیان.",
+      "author": "",
+      "date": "2026-11-29T13:33:39+00:00",
+      "source_url": "https://t.me/Poemestic/8034",
+      "status": "needs_review",
+      "first_seen_at": "2026-11-29T19:15:11.713347+00:00"
+    },
+    {
+      "id": "8035",
+      "text": "گاه گویم که بنالم ز پریشانی حالم\nباز گویم که عیان‌ست چه حاجت به بیانم.\n-سعدی.",
+      "author": "",
+      "date": "2026-11-29T19:03:30+00:00",
+      "source_url": "https://t.me/Poemestic/8035",
+      "status": "needs_review",
+      "first_seen_at": "2026-11-29T19:15:11.713347+00:00"
     }
   ]
 }
