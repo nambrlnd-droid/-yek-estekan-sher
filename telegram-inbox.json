@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-11-30T01:27:21.308183+00:00",
-  "fetched_this_run": 962,
-  "archive_cursor": null,
-  "archive_pages_this_run": 48,
+  "updated_at": "2026-11-30T10:41:47.823947+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 2446,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -27067,6 +27067,15 @@
       "source_url": "https://t.me/Poemestic/8039",
       "status": "needs_review",
       "first_seen_at": "2026-11-30T01:25:28.857698+00:00"
+    },
+    {
+      "id": "8040",
+      "text": "مادر ای والاترین رویای عشق\nمادر ای دلواپس فردای عشق\nمادر ای غمخوار بی همتای من\nاولین و آخرین معنای عشق.",
+      "author": "",
+      "date": "2026-11-30T09:10:41+00:00",
+      "source_url": "https://t.me/Poemestic/8040",
+      "status": "needs_review",
+      "first_seen_at": "2026-11-30T10:38:25.569833+00:00"
     }
   ]
 }
