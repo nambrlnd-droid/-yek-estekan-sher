@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-01T12:22:35.092636+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 2456,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-02T11:22:59.696606+00:00",
+  "fetched_this_run": 973,
+  "archive_cursor": null,
+  "archive_pages_this_run": 48,
   "posts": [
     {
       "id": "1",
@@ -27148,6 +27148,33 @@
       "source_url": "https://t.me/Poemestic/8049",
       "status": "needs_review",
       "first_seen_at": "2026-12-01T12:18:56.886277+00:00"
+    },
+    {
+      "id": "8050",
+      "text": "عمری دگر بباید بعد از وفات ما را\nکاین عمر طی نمودیم اندر امیدواری.",
+      "author": "",
+      "date": "2026-12-01T15:10:21+00:00",
+      "source_url": "https://t.me/Poemestic/8050",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-02T11:21:10.538294+00:00"
+    },
+    {
+      "id": "8051",
+      "text": "خاکم به سر که رفتی و هنگام رفتنت\nاشکم به دیده آمد و من تار دیدمت.\n-محمدرضا قرقانی.",
+      "author": "",
+      "date": "2026-12-02T10:42:17+00:00",
+      "source_url": "https://t.me/Poemestic/8051",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-02T11:21:10.538294+00:00"
+    },
+    {
+      "id": "8053",
+      "text": "اگر اینان مسلمانند یا رب کافرم گردان\nوگر من کافرم از مسلک ایشان برم گردان.",
+      "author": "",
+      "date": "2026-12-02T10:53:01+00:00",
+      "source_url": "https://t.me/Poemestic/8053",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-02T11:21:10.538294+00:00"
     }
   ]
 }

@@ -19841,6 +19841,26 @@ const incoming=[
     ],
     "author": "مولانا",
     "body": "از همه من گریختم گرچه میان مردمم."
+  },
+  {
+    "id": "telegram-8051",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "محمدرضا قرقانی",
+    "body": "خاکم به سر که رفتی و هنگام رفتنت\nاشکم به دیده آمد و من تار دیدمت."
+  },
+  {
+    "id": "telegram-8053",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "",
+    "body": "اگر اینان مسلمانند یا رب کافرم گردان\nوگر من کافرم از مسلک ایشان برم گردان."
   }
 ];
 const norm=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}\u200c\u200e\u200fـ]/gu,'').toLowerCase();
