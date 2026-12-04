@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-04T08:40:06.337169+00:00",
-  "fetched_this_run": 984,
-  "archive_cursor": null,
-  "archive_pages_this_run": 49,
+  "updated_at": "2026-12-04T17:30:30.641979+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 2549,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -27319,6 +27319,69 @@
       "source_url": "https://t.me/Poemestic/8072",
       "status": "needs_review",
       "first_seen_at": "2026-12-04T08:38:20.264217+00:00"
+    },
+    {
+      "id": "8074",
+      "text": "چشم هایم نکند میل تماشای کسی\nتا خیالت به سرم هست فقط مال منی.\n-شیدای زمان.",
+      "author": "",
+      "date": "2026-12-04T09:50:25+00:00",
+      "source_url": "https://t.me/Poemestic/8074",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-04T17:27:09.622293+00:00"
+    },
+    {
+      "id": "8075",
+      "text": "دیگران درحد ممنون و سپاس و مرسی‌اند\nتو ولی دورت بگردم من فدایت جانمی‌.\n-حمیدرضا قبادی راد‎‌‌‎‌‌‎‌.",
+      "author": "",
+      "date": "2026-12-04T10:52:18+00:00",
+      "source_url": "https://t.me/Poemestic/8075",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-04T17:27:09.622293+00:00"
+    },
+    {
+      "id": "8076",
+      "text": "ناله را هرچند می‌خواهم که پنهان برکشم\nسینه می‌گوید که من تنگ آمدم، فریاد کن.\n -امیرخسرو دهلوی.",
+      "author": "",
+      "date": "2026-12-04T11:08:36+00:00",
+      "source_url": "https://t.me/Poemestic/8076",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-04T17:27:09.622293+00:00"
+    },
+    {
+      "id": "8077",
+      "text": "منبع آهنگای ترند اینستا که پیداشون نمیکنی :\n@TrendMusic ✅",
+      "author": "",
+      "date": "2026-12-04T11:19:43+00:00",
+      "source_url": "https://t.me/Poemestic/8077",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-04T17:27:09.622293+00:00"
+    },
+    {
+      "id": "8078",
+      "text": "کجایی دخترم؟ - شایان یو",
+      "author": "",
+      "date": "2026-12-04T11:24:21+00:00",
+      "source_url": "https://t.me/Poemestic/8078",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-04T17:27:09.622293+00:00"
+    },
+    {
+      "id": "8079",
+      "text": "آنچه می‌خواهم نمی‌بینم، \nوآنچه می‌بینم نمی‌خواهم. \n-شفیعی کدکنی.",
+      "author": "",
+      "date": "2026-12-04T11:37:49+00:00",
+      "source_url": "https://t.me/Poemestic/8079",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-04T17:27:09.622293+00:00"
+    },
+    {
+      "id": "8080",
+      "text": "خنده هایت میبرد دل از کف هر غنچه ای\nبا نگاهت درد را بی نسخه درمان میکنی.\n-مولانا.",
+      "author": "",
+      "date": "2026-12-04T12:25:05+00:00",
+      "source_url": "https://t.me/Poemestic/8080",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-04T17:27:09.622293+00:00"
     }
   ]
 }

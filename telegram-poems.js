@@ -19961,6 +19961,56 @@ const incoming=[
     ],
     "author": "",
     "body": "می‌خواهمت چنانکه شب خسته خواب را \nمی‌جویمت چنانکه لب تشنه آب را."
+  },
+  {
+    "id": "telegram-8074",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "شیدای زمان",
+    "body": "چشم هایم نکند میل تماشای کسی\nتا خیالت به سرم هست فقط مال منی."
+  },
+  {
+    "id": "telegram-8076",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "امیرخسرو دهلوی",
+    "body": "ناله را هرچند می‌خواهم که پنهان برکشم\nسینه می‌گوید که من تنگ آمدم، فریاد کن."
+  },
+  {
+    "id": "telegram-8077",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "",
+    "body": "منبع آهنگای ترند اینستا که پیداشون نمیکنی :\n@TrendMusic ✅"
+  },
+  {
+    "id": "telegram-8078",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "",
+    "body": "کجایی دخترم؟ - شایان یو"
+  },
+  {
+    "id": "telegram-8079",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "شفیعی کدکنی",
+    "body": "آنچه می‌خواهم نمی‌بینم، \nوآنچه می‌بینم نمی‌خواهم."
   }
 ];
 const norm=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}\u200c\u200e\u200fـ]/gu,'').toLowerCase();
