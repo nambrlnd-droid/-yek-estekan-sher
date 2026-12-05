@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-05T07:55:55.047610+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 2586,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-05T17:16:18.312472+00:00",
+  "fetched_this_run": 1003,
+  "archive_cursor": null,
+  "archive_pages_this_run": 50,
   "posts": [
     {
       "id": "1",
@@ -27472,6 +27472,69 @@
       "source_url": "https://t.me/Poemestic/8151",
       "status": "needs_review",
       "first_seen_at": "2026-12-05T00:13:00.031878+00:00"
+    },
+    {
+      "id": "8155",
+      "text": "در نمازم بین سجده لحظه ای عطرت رسید\nآنقدر در سجده ماندم تا قضا شد آن نماز.",
+      "author": "",
+      "date": "2026-12-05T10:40:25+00:00",
+      "source_url": "https://t.me/Poemestic/8155",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T17:14:28.357475+00:00"
+    },
+    {
+      "id": "8156",
+      "text": "اینکه تو دیگر نیستی را باز یادم رفت\nگفتی کبوتر با کبوتر، باز یادم رفت\nزخمی که بر جانم زدی بی‌آسمانم کرد\nهرچند بالم خوب شد، پرواز یادم رفت.\n-محدثه آشتیانی.",
+      "author": "",
+      "date": "2026-12-05T10:58:08+00:00",
+      "source_url": "https://t.me/Poemestic/8156",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T17:14:28.357475+00:00"
+    },
+    {
+      "id": "8157",
+      "text": "پلی لیست مخصوص روزای بارونیت : \n@Playlist",
+      "author": "",
+      "date": "2026-12-05T11:25:34+00:00",
+      "source_url": "https://t.me/Poemestic/8157",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T17:14:28.357475+00:00"
+    },
+    {
+      "id": "8158",
+      "text": "تو بارون که رفتی - قمیشی",
+      "author": "",
+      "date": "2026-12-05T11:30:16+00:00",
+      "source_url": "https://t.me/Poemestic/8158",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T17:14:28.357475+00:00"
+    },
+    {
+      "id": "8159",
+      "text": "من ‏در این ‏خلوتِ خاموشِ سکوت\nاگر از یاد تو ‏یادی نکنم می‌شکنم.\n-سهراب‌ سپهری.",
+      "author": "",
+      "date": "2026-12-05T11:43:31+00:00",
+      "source_url": "https://t.me/Poemestic/8159",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T17:14:28.357475+00:00"
+    },
+    {
+      "id": "8160",
+      "text": "نه وصل یار مساعد، \nنه من به هجر صبور.",
+      "author": "",
+      "date": "2026-12-05T12:01:04+00:00",
+      "source_url": "https://t.me/Poemestic/8160",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T17:14:28.357475+00:00"
+    },
+    {
+      "id": "8161",
+      "text": "تا که رسیدم بَرِ تو، \nاز همه بیزار شدم.\n-مولانا.",
+      "author": "",
+      "date": "2026-12-05T12:42:07+00:00",
+      "source_url": "https://t.me/Poemestic/8161",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T17:14:28.357475+00:00"
     }
   ]
 }
