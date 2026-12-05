@@ -20011,6 +20011,26 @@ const incoming=[
     ],
     "author": "شفیعی کدکنی",
     "body": "آنچه می‌خواهم نمی‌بینم، \nوآنچه می‌بینم نمی‌خواهم."
+  },
+  {
+    "id": "telegram-8096",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "مولانا",
+    "body": "با تو برهنه خوشترم، \nجامه ز تن برون کنم."
+  },
+  {
+    "id": "telegram-8151",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "",
+    "body": "خون مُرده شد از حسرت بوسیدن تو\nاز بس لب خویش را مکیدم در خواب."
   }
 ];
 const norm=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}\u200c\u200e\u200fـ]/gu,'').toLowerCase();

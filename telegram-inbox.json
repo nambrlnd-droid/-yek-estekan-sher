@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-04T17:30:30.641979+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 2549,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-05T00:14:56.237001+00:00",
+  "fetched_this_run": 995,
+  "archive_cursor": null,
+  "archive_pages_this_run": 49,
   "posts": [
     {
       "id": "1",
@@ -27382,6 +27382,96 @@
       "source_url": "https://t.me/Poemestic/8080",
       "status": "needs_review",
       "first_seen_at": "2026-12-04T17:27:09.622293+00:00"
+    },
+    {
+      "id": "8082",
+      "text": "بوسه گر دادی که دادی، گر ندادی عیب نیست؛\nچون که بوسه از لب دلدار، زوری بهتر است.",
+      "author": "",
+      "date": "2026-12-04T18:33:07+00:00",
+      "source_url": "https://t.me/Poemestic/8082",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T00:13:00.031878+00:00"
+    },
+    {
+      "id": "8086",
+      "text": "همه با یار خوش و من به غمِ یار خوشم\nسخت کاری‌ست ولی من به همین کار خوشم.",
+      "author": "",
+      "date": "2026-12-04T18:44:36+00:00",
+      "source_url": "https://t.me/Poemestic/8086",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T00:13:00.031878+00:00"
+    },
+    {
+      "id": "8096",
+      "text": "با تو برهنه خوشترم، \nجامه ز تن برون کنم.\n-مولانا.",
+      "author": "",
+      "date": "2026-12-04T18:57:10+00:00",
+      "source_url": "https://t.me/Poemestic/8096",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T00:13:00.031878+00:00"
+    },
+    {
+      "id": "8105",
+      "text": "من بلد نيستم از عشق، پشیمان شوم \nاينقدر به پایت ميمانم تا ويران شوم.",
+      "author": "",
+      "date": "2026-12-04T19:09:41+00:00",
+      "source_url": "https://t.me/Poemestic/8105",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T00:13:00.031878+00:00"
+    },
+    {
+      "id": "8110",
+      "text": "تو را \nباران \nبه باران \nگریه کردم.",
+      "author": "",
+      "date": "2026-12-04T19:20:20+00:00",
+      "source_url": "https://t.me/Poemestic/8110",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T00:13:00.031878+00:00"
+    },
+    {
+      "id": "8118",
+      "text": "به تکرارت تمایل دارم و شوقي به دیدارت؛\nو دیدارت کند افزون بر عشق و میل تکرارت.",
+      "author": "",
+      "date": "2026-12-04T19:32:37+00:00",
+      "source_url": "https://t.me/Poemestic/8118",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T00:13:00.031878+00:00"
+    },
+    {
+      "id": "8125",
+      "text": "عاقل آن است که این موقع شب خوابیده؛\nمنِ دیوانه که خوابم به خیالت طی شد.",
+      "author": "",
+      "date": "2026-12-04T19:44:39+00:00",
+      "source_url": "https://t.me/Poemestic/8125",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T00:13:00.031878+00:00"
+    },
+    {
+      "id": "8134",
+      "text": "دل تنگ و دست تنگ و جهان تنگ و کار تنگ\nاز چهار سو گرفته مرا، روزگار تنگ.\n-بیدل نیشابوری.",
+      "author": "",
+      "date": "2026-12-04T19:56:28+00:00",
+      "source_url": "https://t.me/Poemestic/8134",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T00:13:00.031878+00:00"
+    },
+    {
+      "id": "8144",
+      "text": "به کسی که با تو هر شب\nهمه شوق گفت‌وگو بود \nچه رسیده است که امشب،\nسرِ گفت‌وگو ندارد؟",
+      "author": "",
+      "date": "2026-12-04T20:09:24+00:00",
+      "source_url": "https://t.me/Poemestic/8144",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T00:13:00.031878+00:00"
+    },
+    {
+      "id": "8151",
+      "text": "خون مُرده شد از حسرت بوسیدن تو\nاز بس لب خویش را مکیدم در خواب.",
+      "author": "",
+      "date": "2026-12-04T20:20:38+00:00",
+      "source_url": "https://t.me/Poemestic/8151",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T00:13:00.031878+00:00"
     }
   ]
 }
