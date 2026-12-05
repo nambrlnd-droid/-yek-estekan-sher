@@ -20101,6 +20101,36 @@ const incoming=[
     ],
     "author": "مولانا",
     "body": "تا که رسیدم بَرِ تو، \nاز همه بیزار شدم."
+  },
+  {
+    "id": "telegram-8162",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "سارا یوسفی",
+    "body": "دختری لجباز بودم قبلِ تو اما بدان\nپیش تو کوهی پر از شرم و خجالت می‌شوم."
+  },
+  {
+    "id": "telegram-8165",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "سعدی",
+    "body": "دل نهادم به صبوری که \nجز این چاره ندانم."
+  },
+  {
+    "id": "telegram-8166",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "",
+    "body": "در ستايش جزئيات تو كاش می‌توانستم مويرگ چشمت را ببوسم."
   }
 ];
 const norm=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}\u200c\u200e\u200fـ]/gu,'').toLowerCase();

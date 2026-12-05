@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-05T17:16:18.312472+00:00",
-  "fetched_this_run": 1003,
-  "archive_cursor": null,
-  "archive_pages_this_run": 50,
+  "updated_at": "2026-12-05T23:20:06.384390+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 2603,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -27535,6 +27535,51 @@
       "source_url": "https://t.me/Poemestic/8161",
       "status": "needs_review",
       "first_seen_at": "2026-12-05T17:14:28.357475+00:00"
+    },
+    {
+      "id": "8162",
+      "text": "دختری لجباز بودم قبلِ تو اما بدان\nپیش تو کوهی پر از شرم و خجالت می‌شوم.\n-سارا یوسفی.",
+      "author": "",
+      "date": "2026-12-05T17:21:48+00:00",
+      "source_url": "https://t.me/Poemestic/8162",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T23:16:42.713357+00:00"
+    },
+    {
+      "id": "8164",
+      "text": "از زمزمه دلتنگیم، از همهمه بیزاریم \nنه طاقت خاموشی، نه تاب سخن داریم\nآوار پریشانی‌ست، رو سوی چه بگریزیم؟ \nهنگامه حیرانی‌ست خود را به که بسپاریم؟\n-حسین منزوی.",
+      "author": "",
+      "date": "2026-12-05T18:51:57+00:00",
+      "source_url": "https://t.me/Poemestic/8164",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T23:16:42.713357+00:00"
+    },
+    {
+      "id": "8165",
+      "text": "دل نهادم به صبوری که \nجز این چاره ندانم.\n-سعدی.",
+      "author": "",
+      "date": "2026-12-05T19:06:30+00:00",
+      "source_url": "https://t.me/Poemestic/8165",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T23:16:42.713357+00:00"
+    },
+    {
+      "id": "8166",
+      "text": "در ستايش جزئيات تو كاش می‌توانستم مويرگ چشمت را ببوسم.",
+      "author": "",
+      "date": "2026-12-05T19:59:20+00:00",
+      "source_url": "https://t.me/Poemestic/8166",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T23:16:42.713357+00:00"
+    },
+    {
+      "id": "8167",
+      "text": "تو چه دانی که پسِ هر نگه ساده ی من \nچه جنونی، چه نیازی، چه غمی ست؟\n-مهدی اخوان ثالث‌.",
+      "author": "",
+      "date": "2026-12-05T20:18:24+00:00",
+      "source_url": "https://t.me/Poemestic/8167",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-05T23:16:42.713357+00:00"
     }
   ]
 }
