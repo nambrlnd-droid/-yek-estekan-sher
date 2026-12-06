@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-06T04:03:36.478030+00:00",
-  "fetched_this_run": 1013,
-  "archive_cursor": null,
-  "archive_pages_this_run": 50,
+  "updated_at": "2026-12-06T13:35:08.827257+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 2613,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -27580,6 +27580,60 @@
       "source_url": "https://t.me/Poemestic/8167",
       "status": "needs_review",
       "first_seen_at": "2026-12-05T23:16:42.713357+00:00"
+    },
+    {
+      "id": "8168",
+      "text": "دیر است که دلدار پیامی نفرستاد\nننوشت سلامی و کلامی نفرستاد\nصد نامه فرستادم و آن شاه سواران\nپیکی ندوانید و سلامی نفرستاد.\n-حافظ.",
+      "author": "",
+      "date": "2026-12-06T10:14:11+00:00",
+      "source_url": "https://t.me/Poemestic/8168",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-06T13:31:20.411965+00:00"
+    },
+    {
+      "id": "8169",
+      "text": "دلتنگم و دیدار تو درمان منست\nبی‌رنگ رُخت زمانه زندان منست\nبر هیچ دلی مباد و بر هیچ تنی\nآنچه از غمِ هجران تو بر جان منست.",
+      "author": "",
+      "date": "2026-12-06T10:36:43+00:00",
+      "source_url": "https://t.me/Poemestic/8169",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-06T13:31:20.411965+00:00"
+    },
+    {
+      "id": "8170",
+      "text": "تو  می گذری زمان می گذرد چه کنم؟\nبا دلی که از تو توان گذشتنش نیست.\n-سهراب سپهری.",
+      "author": "",
+      "date": "2026-12-06T11:12:07+00:00",
+      "source_url": "https://t.me/Poemestic/8170",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-06T13:31:20.411965+00:00"
+    },
+    {
+      "id": "8171",
+      "text": "بیوهای مود مینیمال تکخطی \nاین چنل پره ازشون:\n@Bio",
+      "author": "",
+      "date": "2026-12-06T12:20:41+00:00",
+      "source_url": "https://t.me/Poemestic/8171",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-06T13:31:20.411965+00:00"
+    },
+    {
+      "id": "8172",
+      "text": "نوتیفشو میخوای؟ اینو بذار بیوت:",
+      "author": "",
+      "date": "2026-12-06T12:29:23+00:00",
+      "source_url": "https://t.me/Poemestic/8172",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-06T13:31:20.411965+00:00"
+    },
+    {
+      "id": "8173",
+      "text": "دل ز تن بردی و در جانی هنوز\nدردها دادی و درمانی هنوز.\n-امیر خسرو دهلوی.",
+      "author": "",
+      "date": "2026-12-06T12:45:30+00:00",
+      "source_url": "https://t.me/Poemestic/8173",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-06T13:31:20.411965+00:00"
     }
   ]
 }
