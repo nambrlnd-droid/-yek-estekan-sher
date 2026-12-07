@@ -20231,6 +20231,16 @@ const incoming=[
     ],
     "author": "مهدیه رضایی",
     "body": "خواستگاه من باش.\nاگر مردم تو مزار من باش."
+  },
+  {
+    "id": "telegram-8183",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "مولانا",
+    "body": "با یاد تو می‌خوابم، در خواب تو را بینم\nاز خواب چو برخیزم، اول تو به یاد آیی."
   }
 ];
 const norm=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}\u200c\u200e\u200fـ]/gu,'').toLowerCase();
