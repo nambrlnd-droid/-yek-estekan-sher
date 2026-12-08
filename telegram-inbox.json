@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-08T03:15:57.315175+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 2672,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-08T14:31:42.742956+00:00",
+  "fetched_this_run": 1028,
+  "archive_cursor": null,
+  "archive_pages_this_run": 51,
   "posts": [
     {
       "id": "1",
@@ -27760,6 +27760,24 @@
       "source_url": "https://t.me/Poemestic/8189",
       "status": "needs_review",
       "first_seen_at": "2026-12-08T03:12:34.069944+00:00"
+    },
+    {
+      "id": "8190",
+      "text": "گفتم دری ز خلق ببندم به روی خویش\nدردیست در دلم که ز دیوار بگذرد.\n-سعدی.",
+      "author": "",
+      "date": "2026-12-08T10:17:46+00:00",
+      "source_url": "https://t.me/Poemestic/8190",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-08T14:29:52.479808+00:00"
+    },
+    {
+      "id": "8191",
+      "text": "از خویش سیه روزتری می‌جستم\nدستم بگرفتند و به دستم دادند.\n-اشراق بیرجندی.",
+      "author": "",
+      "date": "2026-12-08T11:43:20+00:00",
+      "source_url": "https://t.me/Poemestic/8191",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-08T14:29:52.479808+00:00"
     }
   ]
 }

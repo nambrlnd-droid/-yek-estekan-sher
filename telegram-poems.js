@@ -20261,6 +20261,26 @@ const incoming=[
     ],
     "author": "",
     "body": "اگر به مصدومیت روحی دچارید نوشته های امیر رو نخونید لطفاً."
+  },
+  {
+    "id": "telegram-8190",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "سعدی",
+    "body": "گفتم دری ز خلق ببندم به روی خویش\nدردیست در دلم که ز دیوار بگذرد."
+  },
+  {
+    "id": "telegram-8191",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "اشراق بیرجندی",
+    "body": "از خویش سیه روزتری می‌جستم\nدستم بگرفتند و به دستم دادند."
   }
 ];
 const norm=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}\u200c\u200e\u200fـ]/gu,'').toLowerCase();
