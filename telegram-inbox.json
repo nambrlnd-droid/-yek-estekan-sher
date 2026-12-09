@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-08T14:31:42.742956+00:00",
-  "fetched_this_run": 1028,
-  "archive_cursor": null,
-  "archive_pages_this_run": 51,
+  "updated_at": "2026-12-09T01:03:19.097229+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 2675,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -27778,6 +27778,33 @@
       "source_url": "https://t.me/Poemestic/8191",
       "status": "needs_review",
       "first_seen_at": "2026-12-08T14:29:52.479808+00:00"
+    },
+    {
+      "id": "8192",
+      "text": "گفتم ای ظالم چه حال افتاده‌ است اکنون تو را؟\nگفت آنچه از غارت آوردم، به غارت میبرند.\n-ابن‌ یمین.",
+      "author": "",
+      "date": "2026-12-08T14:52:27+00:00",
+      "source_url": "https://t.me/Poemestic/8192",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-09T00:59:30.737200+00:00"
+    },
+    {
+      "id": "8193",
+      "text": "هر شب از سینه‌ی من تیرِ بلا می‌گذرد\nتو چه دانی که بر این سینه چه‌ها می‌گذرد؟\n-امیرخسرو دهلوی‌.",
+      "author": "",
+      "date": "2026-12-08T15:51:12+00:00",
+      "source_url": "https://t.me/Poemestic/8193",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-09T00:59:30.737200+00:00"
+    },
+    {
+      "id": "8195",
+      "text": "گاه تلخ می‌شود و تلخی هایش هم شیرین‌ست،\nمگر چند‌ مثل اون دارم من؟",
+      "author": "",
+      "date": "2026-12-08T17:15:54+00:00",
+      "source_url": "https://t.me/Poemestic/8195",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-09T00:59:30.737200+00:00"
     }
   ]
 }
