@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-09T12:50:08.759815+00:00",
-  "fetched_this_run": 1031,
-  "archive_cursor": null,
-  "archive_pages_this_run": 51,
+  "updated_at": "2026-12-10T04:14:29.590604+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 2679,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -27805,6 +27805,42 @@
       "source_url": "https://t.me/Poemestic/8195",
       "status": "needs_review",
       "first_seen_at": "2026-12-09T00:59:30.737200+00:00"
+    },
+    {
+      "id": "8196",
+      "text": "در محفل خود راه مده همچو منی را\nافسرده دل افسرده کند انجمنی را.",
+      "author": "",
+      "date": "2026-12-09T13:48:39+00:00",
+      "source_url": "https://t.me/Poemestic/8196",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-10T04:10:33.220479+00:00"
+    },
+    {
+      "id": "8197",
+      "text": "من خنده كنم بر دل، او خنده كند برمن\nاينجاست كه ميخندد ويرانه به ديوانه.\nمن خنده کنم بر‌ من، او خنده زند بر‌من \nاینجاست که میخندد دیوانه به دیوانه.",
+      "author": "",
+      "date": "2026-12-09T14:12:43+00:00",
+      "source_url": "https://t.me/Poemestic/8197",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-10T04:10:33.220479+00:00"
+    },
+    {
+      "id": "8200",
+      "text": "سخن عشق تو بی آنکه برآید به زبانم\nرنگ رخساره خبر می‌دهد از حال نهانم.\n-سعدی.",
+      "author": "",
+      "date": "2026-12-09T14:45:01+00:00",
+      "source_url": "https://t.me/Poemestic/8200",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-10T04:10:33.220479+00:00"
+    },
+    {
+      "id": "8202",
+      "text": "شده باران بزند، خاطره ای درد شود؟\nبی تو هرشب منم و صدشبِ بارانی و درد.\n-پروانه حسینی.",
+      "author": "",
+      "date": "2026-12-09T19:33:53+00:00",
+      "source_url": "https://t.me/Poemestic/8202",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-10T04:10:33.220479+00:00"
     }
   ]
 }
