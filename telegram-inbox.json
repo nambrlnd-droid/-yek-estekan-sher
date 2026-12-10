@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-10T04:14:29.590604+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 2679,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-10T19:46:11.135084+00:00",
+  "fetched_this_run": 1035,
+  "archive_cursor": null,
+  "archive_pages_this_run": 51,
   "posts": [
     {
       "id": "1",
@@ -27841,6 +27841,60 @@
       "source_url": "https://t.me/Poemestic/8202",
       "status": "needs_review",
       "first_seen_at": "2026-12-10T04:10:33.220479+00:00"
+    },
+    {
+      "id": "8203",
+      "text": "اگر صبح زودتر از من بیدار شدی\nبوسم کن\nاما اگر من\nزودتر بیدار شدم\nبر سینه‌ات\nمنتظر همان بوسه\nمی‌مانم.\n-عباس معروفی.",
+      "author": "",
+      "date": "2026-12-10T09:31:58+00:00",
+      "source_url": "https://t.me/Poemestic/8203",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-10T19:44:08.507155+00:00"
+    },
+    {
+      "id": "8204",
+      "text": "ترسم این است نیایی و دگر پیر شوم\nبگذرد فصل جوانی و زمین گیر شوم\nآینه بشکند از غصه ی تنهایی من\nآنقدر گریه کنم از غم تو، سیر شوم.",
+      "author": "",
+      "date": "2026-12-10T12:33:58+00:00",
+      "source_url": "https://t.me/Poemestic/8204",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-10T19:44:08.507155+00:00"
+    },
+    {
+      "id": "8205",
+      "text": "گر بیای دهمت چای و نیایی به جهنم\nمن که باید بخورم چای، چه بیایی چه نیایی.",
+      "author": "",
+      "date": "2026-12-10T15:49:33+00:00",
+      "source_url": "https://t.me/Poemestic/8205",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-10T19:44:08.507155+00:00"
+    },
+    {
+      "id": "8206",
+      "text": "ترکیب سیگار، اورثینک و حرفای ناگفته می‌شه این چنل:\n@overthinking",
+      "author": "",
+      "date": "2026-12-10T18:56:28+00:00",
+      "source_url": "https://t.me/Poemestic/8206",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-10T19:44:08.507155+00:00"
+    },
+    {
+      "id": "8207",
+      "text": "اورثینکر نیستی نیا.",
+      "author": "",
+      "date": "2026-12-10T19:00:01+00:00",
+      "source_url": "https://t.me/Poemestic/8207",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-10T19:44:08.507155+00:00"
+    },
+    {
+      "id": "8208",
+      "text": "عاشق فصل خزانی؟ من خزانت می شوم \nبا همه بی رنگی ام، رنگین کمانت می شوم\nتکیه کن بر شانه ام هر قدر می خواهی ببار\n با همه بی جانی ام، آرام جانت می شوم‌.\n-ارس آرامی‌.",
+      "author": "",
+      "date": "2026-12-10T19:11:01+00:00",
+      "source_url": "https://t.me/Poemestic/8208",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-10T19:44:08.507155+00:00"
     }
   ]
 }
