@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-12T19:02:11.166038+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 2757,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-13T08:00:47.083349+00:00",
+  "fetched_this_run": 1060,
+  "archive_cursor": null,
+  "archive_pages_this_run": 52,
   "posts": [
     {
       "id": "1",
@@ -28084,6 +28084,24 @@
       "source_url": "https://t.me/Poemestic/8283",
       "status": "needs_review",
       "first_seen_at": "2026-12-12T18:58:09.994432+00:00"
+    },
+    {
+      "id": "8284",
+      "text": "غصه را هر صبح و شب با اشتها خوردم ولی\nاز گلویم بعد تو یک آب خوش پایین نرفت.\n-شیدا صیادی پور.",
+      "author": "",
+      "date": "2026-12-12T19:37:20+00:00",
+      "source_url": "https://t.me/Poemestic/8284",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-13T07:58:42.039225+00:00"
+    },
+    {
+      "id": "8286",
+      "text": "دلم تنگ و دستم از تو کوتاه؛\nخودت را جای من امشب بغل کن.",
+      "author": "",
+      "date": "2026-12-12T19:48:01+00:00",
+      "source_url": "https://t.me/Poemestic/8286",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-13T07:58:42.039225+00:00"
     }
   ]
 }
