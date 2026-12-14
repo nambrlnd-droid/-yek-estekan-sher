@@ -20551,6 +20551,16 @@ const incoming=[
     ],
     "author": "بیدل دهلوی",
     "body": "همچو موج \nاز تهمتِ \nدامِ \nتعلق \nفارغیم."
+  },
+  {
+    "id": "telegram-8295",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "",
+    "body": "بغلم کن بغلم با بغلت ساز شود\nرقص زیبای تنت برتنم آغاز شود\nوای از آن لحظه که تو در بغلم ناز کنی\nدکمه پیرهنت در بغلم باز شود."
   }
 ];
 const norm=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}\u200c\u200e\u200fـ]/gu,'').toLowerCase();

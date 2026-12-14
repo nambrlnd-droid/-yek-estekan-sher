@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-13T23:53:17.207690+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 2776,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-14T14:12:28.185656+00:00",
+  "fetched_this_run": 1068,
+  "archive_cursor": null,
+  "archive_pages_this_run": 53,
   "posts": [
     {
       "id": "1",
@@ -28165,6 +28165,15 @@
       "source_url": "https://t.me/Poemestic/8294",
       "status": "needs_review",
       "first_seen_at": "2026-12-13T23:49:42.953233+00:00"
+    },
+    {
+      "id": "8295",
+      "text": "بغلم کن بغلم با بغلت ساز شود\nرقص زیبای تنت برتنم آغاز شود\nوای از آن لحظه که تو در بغلم ناز کنی\nدکمه پیرهنت در بغلم باز شود.",
+      "author": "",
+      "date": "2026-12-14T12:19:11+00:00",
+      "source_url": "https://t.me/Poemestic/8295",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-14T14:10:26.728029+00:00"
     }
   ]
 }
