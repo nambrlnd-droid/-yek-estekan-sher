@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-16T16:07:46.218003+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 2850,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-16T23:06:03.090688+00:00",
+  "fetched_this_run": 1092,
+  "archive_cursor": null,
+  "archive_pages_this_run": 54,
   "posts": [
     {
       "id": "1",
@@ -28426,6 +28426,24 @@
       "source_url": "https://t.me/Poemestic/8326",
       "status": "needs_review",
       "first_seen_at": "2026-12-16T16:03:05.208912+00:00"
+    },
+    {
+      "id": "8327",
+      "text": "هر رهگذری محرم اسرار نگردد\nصحرای نمک زار، چمن زار نگردد \nهر جا که رسیدی رفاقت مکن ای دوست \nهر بی سر و پا، یار وفا دار نگردد.\n-صائب تبریزی.",
+      "author": "",
+      "date": "2026-12-16T17:24:13+00:00",
+      "source_url": "https://t.me/Poemestic/8327",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-16T23:04:11.686135+00:00"
+    },
+    {
+      "id": "8328",
+      "text": "طلب از خدای کردم که بمیرم ار نیایی\nتو نیامدی و ترسم که درین طلب بمیرم.\n-قاآنی.",
+      "author": "",
+      "date": "2026-12-16T17:44:28+00:00",
+      "source_url": "https://t.me/Poemestic/8328",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-16T23:04:11.686135+00:00"
     }
   ]
 }
