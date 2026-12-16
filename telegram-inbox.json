@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-16T05:16:59.946085+00:00",
-  "fetched_this_run": 1080,
-  "archive_cursor": null,
-  "archive_pages_this_run": 53,
+  "updated_at": "2026-12-16T16:07:46.218003+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 2850,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -28372,6 +28372,60 @@
       "source_url": "https://t.me/Poemestic/8318",
       "status": "needs_review",
       "first_seen_at": "2026-12-16T05:14:50.161136+00:00"
+    },
+    {
+      "id": "8320",
+      "text": "ما به جرم ساده لوحی اینچنین تنها شدیم\nمردمان این زمانه با دورنگی خوش ترند.\n-مسیحا.",
+      "author": "",
+      "date": "2026-12-16T11:46:55+00:00",
+      "source_url": "https://t.me/Poemestic/8320",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-16T16:03:05.208912+00:00"
+    },
+    {
+      "id": "8321",
+      "text": "بیوهای مود مینیمال تکخطی \nاین چنل پره ازشون:\n@Bio",
+      "author": "",
+      "date": "2026-12-16T12:02:12+00:00",
+      "source_url": "https://t.me/Poemestic/8321",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-16T16:03:05.208912+00:00"
+    },
+    {
+      "id": "8323",
+      "text": "بلاکت کرده؟ اینو بذار بیوت:",
+      "author": "",
+      "date": "2026-12-16T12:09:50+00:00",
+      "source_url": "https://t.me/Poemestic/8323",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-16T16:03:05.208912+00:00"
+    },
+    {
+      "id": "8324",
+      "text": "آنچه دیدی بر قرار خود نماند\nو آنچه بینی هم نماند برقرار.\n-سعدی.",
+      "author": "",
+      "date": "2026-12-16T12:29:29+00:00",
+      "source_url": "https://t.me/Poemestic/8324",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-16T16:03:05.208912+00:00"
+    },
+    {
+      "id": "8325",
+      "text": "من از عالم تو را تنها گزینم\nروا داری که من غمگین نشینم؟\n-مولانا.",
+      "author": "",
+      "date": "2026-12-16T13:31:00+00:00",
+      "source_url": "https://t.me/Poemestic/8325",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-16T16:03:05.208912+00:00"
+    },
+    {
+      "id": "8326",
+      "text": "گرچه آب رفته باز آید به رود؛\nماهی بیچاره اما مرده بود.\n-سنایی غزنوی.",
+      "author": "",
+      "date": "2026-12-16T14:08:33+00:00",
+      "source_url": "https://t.me/Poemestic/8326",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-16T16:03:05.208912+00:00"
     }
   ]
 }
