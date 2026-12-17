@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-17T10:06:48.930163+00:00",
-  "fetched_this_run": 1091,
-  "archive_cursor": null,
-  "archive_pages_this_run": 54,
+  "updated_at": "2026-12-17T16:42:15.313987+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 2858,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -28444,6 +28444,60 @@
       "source_url": "https://t.me/Poemestic/8328",
       "status": "needs_review",
       "first_seen_at": "2026-12-16T23:04:11.686135+00:00"
+    },
+    {
+      "id": "8331",
+      "text": "ابر و باران و من و یار و ستاده به وداع \nمن جدا گریه کنان، ابر جدا، یار جدا.\n-امیر خسروی دهلوی.",
+      "author": "",
+      "date": "2026-12-17T12:15:47+00:00",
+      "source_url": "https://t.me/Poemestic/8331",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-17T16:37:14.772825+00:00"
+    },
+    {
+      "id": "8332",
+      "text": "در جهان بال و پرِ خویش گشودن آموز\nکه پریدن نتوان با پر و بالِ دگران.\n-اقبال لاهوری.",
+      "author": "",
+      "date": "2026-12-17T12:28:09+00:00",
+      "source_url": "https://t.me/Poemestic/8332",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-17T16:37:14.772825+00:00"
+    },
+    {
+      "id": "8333",
+      "text": "اگه توام فروغ فرخزاد، صادق هدایت، عباس معروفی، کافکا، داستایفسکی، آلبر کامو، بوکوفسکی می‌خونی، قطعا جات اینجاست :\n@Duchar",
+      "author": "",
+      "date": "2026-12-17T13:17:35+00:00",
+      "source_url": "https://t.me/Poemestic/8333",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-17T16:37:14.772825+00:00"
+    },
+    {
+      "id": "8334",
+      "text": "عمیق نیستی نیا.",
+      "author": "",
+      "date": "2026-12-17T13:22:10+00:00",
+      "source_url": "https://t.me/Poemestic/8334",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-17T16:37:14.772825+00:00"
+    },
+    {
+      "id": "8335",
+      "text": "به کویت با دل شاد آمدم، با چشمِ تر رفتم\nبه دل امّید درمان داشتم، درمانده‌تر رفتم.\n-هوشنگ ابتهاج.",
+      "author": "",
+      "date": "2026-12-17T13:39:09+00:00",
+      "source_url": "https://t.me/Poemestic/8335",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-17T16:37:14.772825+00:00"
+    },
+    {
+      "id": "8336",
+      "text": "تو آبی و من آتش، وصل تو نمی‌خواهم\nاین سوختنم خوش‌تر، از سردی و خاموشی.\n-هوشنگ ابتهاج.",
+      "author": "",
+      "date": "2026-12-17T14:01:34+00:00",
+      "source_url": "https://t.me/Poemestic/8336",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-17T16:37:14.772825+00:00"
     }
   ]
 }
