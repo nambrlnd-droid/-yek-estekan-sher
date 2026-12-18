@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-18T12:53:10.204008+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 2869,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-18T18:11:15.574193+00:00",
+  "fetched_this_run": 1103,
+  "archive_cursor": null,
+  "archive_pages_this_run": 55,
   "posts": [
     {
       "id": "1",
@@ -28579,6 +28579,24 @@
       "source_url": "https://t.me/Poemestic/8345",
       "status": "needs_review",
       "first_seen_at": "2026-12-18T12:48:44.765247+00:00"
+    },
+    {
+      "id": "8346",
+      "text": "آنقَدَر نازک بدن هستی که می‌ترسم تنت\nاز نوازش نه که حتی از تماشا بشکند.\n-محمدعلی قائدی.",
+      "author": "",
+      "date": "2026-12-18T13:28:34+00:00",
+      "source_url": "https://t.me/Poemestic/8346",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-18T18:08:37.032379+00:00"
+    },
+    {
+      "id": "8348",
+      "text": "مستیم و نداریم غم سود و زیان را\nهر شب بفروشیم به جامی دو جهان را.\n-فاضل نظری.",
+      "author": "",
+      "date": "2026-12-18T16:17:45+00:00",
+      "source_url": "https://t.me/Poemestic/8348",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-18T18:08:37.032379+00:00"
     }
   ]
 }

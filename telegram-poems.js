@@ -20871,6 +20871,16 @@ const incoming=[
     ],
     "author": "حسین زحمتکش",
     "body": "به یادت آن‌چنان غرق خودم بودم که دریا گفت\nتو را می‌بینم و شک می‌کنم دریا منم یا تو."
+  },
+  {
+    "id": "telegram-8346",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "محمدعلی قائدی",
+    "body": "آنقَدَر نازک بدن هستی که می‌ترسم تنت\nاز نوازش نه که حتی از تماشا بشکند."
   }
 ];
 const norm=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}\u200c\u200e\u200fـ]/gu,'').toLowerCase();
