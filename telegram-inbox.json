@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-18T05:58:50.076226+00:00",
-  "fetched_this_run": 1100,
-  "archive_cursor": null,
-  "archive_pages_this_run": 54,
+  "updated_at": "2026-12-18T12:53:10.204008+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 2869,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -28543,6 +28543,42 @@
       "source_url": "https://t.me/Poemestic/8341",
       "status": "needs_review",
       "first_seen_at": "2026-12-18T00:37:13.605169+00:00"
+    },
+    {
+      "id": "8342",
+      "text": "عمری به بوی یاری کردیم انتظاری\n‏زآن انتظار ما را نگشود هیچ کاری\n‏از دولت وصالش حاصل نشد مرادی\n‏وز محنت فراقش بر دل بماند باری.\n-سعدی.",
+      "author": "",
+      "date": "2026-12-18T12:00:18+00:00",
+      "source_url": "https://t.me/Poemestic/8342",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-18T12:48:44.765247+00:00"
+    },
+    {
+      "id": "8343",
+      "text": "من هربار تصمیم میگیرم دوباره اکسمو دوست داشته باشم یه تکست از اینجا میخونم و پشیمون میشم:\n@Moveon",
+      "author": "",
+      "date": "2026-12-18T12:17:35+00:00",
+      "source_url": "https://t.me/Poemestic/8343",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-18T12:48:44.765247+00:00"
+    },
+    {
+      "id": "8344",
+      "text": "مووآن نکردی بیا.",
+      "author": "",
+      "date": "2026-12-18T12:21:38+00:00",
+      "source_url": "https://t.me/Poemestic/8344",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-18T12:48:44.765247+00:00"
+    },
+    {
+      "id": "8345",
+      "text": "به یادت آن‌چنان غرق خودم بودم که دریا گفت\nتو را می‌بینم و شک می‌کنم دریا منم یا تو.\n-حسین زحمتکش.",
+      "author": "",
+      "date": "2026-12-18T12:39:16+00:00",
+      "source_url": "https://t.me/Poemestic/8345",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-18T12:48:44.765247+00:00"
     }
   ]
 }
