@@ -20831,6 +20831,16 @@ const incoming=[
     ],
     "author": "ابن حسام خوسفی",
     "body": "خواهم که با خیال تو شبها به سر بَرَم\nخود می‌بَرَد خیال تو از دیده خواب را."
+  },
+  {
+    "id": "telegram-8341",
+    "section": "poems",
+    "tags": [
+      1,
+      0
+    ],
+    "author": "راحم تبریزی",
+    "body": "عهد بستی با خودت؟ دیوانه گردانی مرا\nمن که مجنون توام، دیوانه می‌خواهی چکار؟"
   }
 ];
 const norm=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}\u200c\u200e\u200fـ]/gu,'').toLowerCase();

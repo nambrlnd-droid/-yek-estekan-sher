@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-17T20:50:27.796068+00:00",
-  "fetched_this_run": 1097,
-  "archive_cursor": null,
-  "archive_pages_this_run": 54,
+  "updated_at": "2026-12-18T00:40:51.002488+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 2866,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -28534,6 +28534,15 @@
       "source_url": "https://t.me/Poemestic/8340",
       "status": "needs_review",
       "first_seen_at": "2026-12-17T20:48:24.133580+00:00"
+    },
+    {
+      "id": "8341",
+      "text": "عهد بستی با خودت؟ دیوانه گردانی مرا\nمن که مجنون توام، دیوانه می‌خواهی چکار؟\n-راحم تبریزی.",
+      "author": "",
+      "date": "2026-12-17T21:04:41+00:00",
+      "source_url": "https://t.me/Poemestic/8341",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-18T00:37:13.605169+00:00"
     }
   ]
 }
