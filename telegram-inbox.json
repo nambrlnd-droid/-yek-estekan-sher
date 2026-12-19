@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-19T17:46:00.145022+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 2882,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-19T20:35:39.476814+00:00",
+  "fetched_this_run": 1110,
+  "archive_cursor": null,
+  "archive_pages_this_run": 55,
   "posts": [
     {
       "id": "1",
@@ -28660,6 +28660,42 @@
       "source_url": "https://t.me/Poemestic/8357",
       "status": "needs_review",
       "first_seen_at": "2026-12-19T17:40:53.561772+00:00"
+    },
+    {
+      "id": "8358",
+      "text": "گفتنی نیست ولی بی تو کماکان در من\nنفسی هست، دلی هست، ولی جانی نیست.‌\n-محمد عزیزی.",
+      "author": "",
+      "date": "2026-12-19T17:47:56+00:00",
+      "source_url": "https://t.me/Poemestic/8358",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-19T20:33:23.959328+00:00"
+    },
+    {
+      "id": "8359",
+      "text": "‏من چرا دل به تو دادم که دلم می‌شکنی؟\n‏یا چه کردم که نگه باز به من می‌نکنی؟\n‏دل و جانم به تو مشغول و نظر در چپ و راست،\n‏تا ندانند حریفان که تو منظور منی.\n‏دیگران چون بروند از نظر از دل بروند،\n‏تو چنان در دل من رفته که جان در بدنی.\n-سعدی.",
+      "author": "",
+      "date": "2026-12-19T18:08:59+00:00",
+      "source_url": "https://t.me/Poemestic/8359",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-19T20:33:23.959328+00:00"
+    },
+    {
+      "id": "8360",
+      "text": "این ازون چنلاست که تا صبح تکستاشو میخونی :\n@Unsaid",
+      "author": "",
+      "date": "2026-12-19T19:29:04+00:00",
+      "source_url": "https://t.me/Poemestic/8360",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-19T20:33:23.959328+00:00"
+    },
+    {
+      "id": "8361",
+      "text": "سرنوشت من و تو قاعده را ریخت به هم\nکوه شاید که به کوهی برسد، ما هرگز.\n-سیدامین طباطبایی.",
+      "author": "",
+      "date": "2026-12-19T19:39:01+00:00",
+      "source_url": "https://t.me/Poemestic/8361",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-19T20:33:23.959328+00:00"
     }
   ]
 }
