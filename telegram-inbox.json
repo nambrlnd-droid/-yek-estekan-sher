@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-19T20:35:39.476814+00:00",
-  "fetched_this_run": 1110,
-  "archive_cursor": null,
-  "archive_pages_this_run": 55,
+  "updated_at": "2026-12-19T23:38:43.990143+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 2893,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
