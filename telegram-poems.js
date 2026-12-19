@@ -20881,6 +20881,16 @@ const incoming=[
     ],
     "author": "محمدعلی قائدی",
     "body": "آنقَدَر نازک بدن هستی که می‌ترسم تنت\nاز نوازش نه که حتی از تماشا بشکند."
+  },
+  {
+    "id": "telegram-8352",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "",
+    "body": "شک ندارم روز خلقت با تو، خاکم مشترک بود\nاین چنین که غیرعادی زنده هستی، در وجودم."
   }
 ];
 const norm=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}\u200c\u200e\u200fـ]/gu,'').toLowerCase();

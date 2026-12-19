@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-19T07:03:59.919810+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 2869,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-19T13:17:35.485492+00:00",
+  "fetched_this_run": 1103,
+  "archive_cursor": null,
+  "archive_pages_this_run": 55,
   "posts": [
     {
       "id": "1",
@@ -28597,6 +28597,24 @@
       "source_url": "https://t.me/Poemestic/8348",
       "status": "needs_review",
       "first_seen_at": "2026-12-18T18:08:37.032379+00:00"
+    },
+    {
+      "id": "8351",
+      "text": "رفتم به او بگویم: من عاشقت شدم را\nلرزیدم از نگاهش، گفتم عجب هوایی.\n-مجتبی ناصری.",
+      "author": "",
+      "date": "2026-12-19T11:54:47+00:00",
+      "source_url": "https://t.me/Poemestic/8351",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-19T13:15:10.728960+00:00"
+    },
+    {
+      "id": "8352",
+      "text": "شک ندارم روز خلقت با تو، خاکم مشترک بود\nاین چنین که غیرعادی زنده هستی، در وجودم.",
+      "author": "",
+      "date": "2026-12-19T13:14:44+00:00",
+      "source_url": "https://t.me/Poemestic/8352",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-19T13:15:10.728960+00:00"
     }
   ]
 }
