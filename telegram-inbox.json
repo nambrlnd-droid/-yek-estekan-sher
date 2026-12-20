@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-20T08:50:16.643267+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 2893,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-20T14:56:41.103020+00:00",
+  "fetched_this_run": 1114,
+  "archive_cursor": null,
+  "archive_pages_this_run": 55,
   "posts": [
     {
       "id": "1",
@@ -28696,6 +28696,69 @@
       "source_url": "https://t.me/Poemestic/8361",
       "status": "needs_review",
       "first_seen_at": "2026-12-19T20:33:23.959328+00:00"
+    },
+    {
+      "id": "8362",
+      "text": "نمیدانم چه میخواهم بگویم\nزبانم در دهان باز بسته است\nدر تنگ قفس باز است وافسوس\nکه بال مرغ آوازم شکسته است\nنمیدانم چه میخواهم بگویم\nغمی در استخوانم می گدازد\nخیال ناشناسی آشنا رنگ\nگهی می سوزدم گه می نوازد.\n-ابتهاج.",
+      "author": "",
+      "date": "2026-12-20T11:49:14+00:00",
+      "source_url": "https://t.me/Poemestic/8362",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-20T14:54:02.028804+00:00"
+    },
+    {
+      "id": "8363",
+      "text": "دردِ دل با کس نگفتم درد من گفتن نداشت\nخنده بر لب می‌زدم هر چند خندیدن نداشت.",
+      "author": "",
+      "date": "2026-12-20T12:11:57+00:00",
+      "source_url": "https://t.me/Poemestic/8363",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-20T14:54:02.028804+00:00"
+    },
+    {
+      "id": "8365",
+      "text": "تم تلگرام لیلیوم 🤩",
+      "author": "",
+      "date": "2026-12-20T12:25:54+00:00",
+      "source_url": "https://t.me/Poemestic/8365",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-20T14:54:02.028804+00:00"
+    },
+    {
+      "id": "8366",
+      "text": "تم تلگرام چری 🍒",
+      "author": "",
+      "date": "2026-12-20T12:30:33+00:00",
+      "source_url": "https://t.me/Poemestic/8366",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-20T14:54:02.028804+00:00"
+    },
+    {
+      "id": "8367",
+      "text": "هر دوست که دَم زد ز وفا دشمن شد.\n-حافظ.",
+      "author": "",
+      "date": "2026-12-20T12:43:54+00:00",
+      "source_url": "https://t.me/Poemestic/8367",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-20T14:54:02.028804+00:00"
+    },
+    {
+      "id": "8368",
+      "text": "همیشه خواسته ام از خدا فقط او را\nچنانکه خسته تنی، چای قند پهلو را.\n-علیرضا بدیع.",
+      "author": "",
+      "date": "2026-12-20T13:53:28+00:00",
+      "source_url": "https://t.me/Poemestic/8368",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-20T14:54:02.028804+00:00"
+    },
+    {
+      "id": "8369",
+      "text": "دو قدم مانده که پاییز به یغما برود\nاین همه رنگ قشنگ از کف دنیا برود\nهرکه معشوقه برانگیخت گوارایش باد\nدل تنها به چه شوقی پی یلدا برود؟\n-فرامرز عرب عامری.",
+      "author": "",
+      "date": "2026-12-20T14:24:40+00:00",
+      "source_url": "https://t.me/Poemestic/8369",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-20T14:54:02.028804+00:00"
     }
   ]
 }
