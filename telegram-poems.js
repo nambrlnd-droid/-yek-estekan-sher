@@ -21011,6 +21011,16 @@ const incoming=[
     ],
     "author": "علیرضا بدیع",
     "body": "همیشه خواسته ام از خدا فقط او را\nچنانکه خسته تنی، چای قند پهلو را."
+  },
+  {
+    "id": "telegram-8374",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "فاطمه قمری",
+    "body": "بین ما، بین من و تو، انتخاب من، من است\nگرچه این زن دوستت دارد؛ ولی دیوانه نیست."
   }
 ];
 const norm=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}\u200c\u200e\u200fـ]/gu,'').toLowerCase();

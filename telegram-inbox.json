@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-20T19:25:56.288646+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 2916,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-20T22:54:13.744886+00:00",
+  "fetched_this_run": 1118,
+  "archive_cursor": null,
+  "archive_pages_this_run": 55,
   "posts": [
     {
       "id": "1",
@@ -28759,6 +28759,42 @@
       "source_url": "https://t.me/Poemestic/8369",
       "status": "needs_review",
       "first_seen_at": "2026-12-20T14:54:02.028804+00:00"
+    },
+    {
+      "id": "8371",
+      "text": "کانفیگ ویتوری نامحدود فقط ۱۲۰ تومان و کانفیگ ویتوری تانل فقط گیگی ۶ هزار تومان + تست رایگان + ضمانت و پشتیبانی قوی ۲۴ ساعته. \nاکانت سفارش : @Arax_Support ✅\nچنلشون : @VPN_IRIN ✈️",
+      "author": "",
+      "date": "2026-12-20T20:08:00+00:00",
+      "source_url": "https://t.me/Poemestic/8371",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-20T22:52:21.932964+00:00"
+    },
+    {
+      "id": "8372",
+      "text": "گاه ما هم چون نهنگ خسته‌ای جا می‌زنیم \nاو به خشکی می‌زند، ما دل به دریا می‌زنیم.\n-مولانا.",
+      "author": "",
+      "date": "2026-12-20T20:19:01+00:00",
+      "source_url": "https://t.me/Poemestic/8372",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-20T22:52:21.932964+00:00"
+    },
+    {
+      "id": "8373",
+      "text": "دیدی که یار چون ز دل ما خبر نداشت\nما را شکار کرد و بیفکند و برنداشت\nما بی‌خبر شدیم که دیدیم حسن او\nاو خود ز حال بی‌خبر ما خبر نداشت.\n-خاقانی.",
+      "author": "",
+      "date": "2026-12-20T20:36:01+00:00",
+      "source_url": "https://t.me/Poemestic/8373",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-20T22:52:21.932964+00:00"
+    },
+    {
+      "id": "8374",
+      "text": "بین ما، بین من و تو، انتخاب من، من است\nگرچه این زن دوستت دارد؛ ولی دیوانه نیست.\n-فاطمه قمری.",
+      "author": "",
+      "date": "2026-12-20T20:56:44+00:00",
+      "source_url": "https://t.me/Poemestic/8374",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-20T22:52:21.932964+00:00"
     }
   ]
 }
