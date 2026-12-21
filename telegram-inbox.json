@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-21T08:59:00.507407+00:00",
-  "fetched_this_run": 1121,
-  "archive_cursor": null,
-  "archive_pages_this_run": 56,
+  "updated_at": "2026-12-21T19:04:04.233509+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 2937,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -28795,6 +28795,42 @@
       "source_url": "https://t.me/Poemestic/8374",
       "status": "needs_review",
       "first_seen_at": "2026-12-20T22:52:21.932964+00:00"
+    },
+    {
+      "id": "8375",
+      "text": "ما چله نشین شب آزادی خویشیم\nای کاش که یلدای وطن را سحری بود.\n-بیداد خراسانی.",
+      "author": "",
+      "date": "2026-12-21T11:41:28+00:00",
+      "source_url": "https://t.me/Poemestic/8375",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-21T18:59:23.417773+00:00"
+    },
+    {
+      "id": "8376",
+      "text": "کا ر سختی‌ست که توصیف کنم حالم را\nحال من حال درختی‌ست دم نجاری.\n-محمدعلی قائدی.",
+      "author": "",
+      "date": "2026-12-21T12:05:51+00:00",
+      "source_url": "https://t.me/Poemestic/8376",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-21T18:59:23.417773+00:00"
+    },
+    {
+      "id": "8379",
+      "text": "شب یلداست هجران تو ما را\nنه صبح آید، نه خواب آید، نه فردا.\n-خاقانی.",
+      "author": "",
+      "date": "2026-12-21T13:03:36+00:00",
+      "source_url": "https://t.me/Poemestic/8379",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-21T18:59:23.417773+00:00"
+    },
+    {
+      "id": "8380",
+      "text": "‏ای که میپرسی ز من کان ماه را منزل کجاست؟\nمنزل او در دل است، اما ندانم دل کجاست.\n-هلالی ‌جغتایی.",
+      "author": "",
+      "date": "2026-12-21T16:09:13+00:00",
+      "source_url": "https://t.me/Poemestic/8380",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-21T18:59:23.417773+00:00"
     }
   ]
 }
