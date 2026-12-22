@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-22T08:02:20.692149+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 2937,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-22T15:55:58.747013+00:00",
+  "fetched_this_run": 1124,
+  "archive_cursor": null,
+  "archive_pages_this_run": 56,
   "posts": [
     {
       "id": "1",
@@ -28831,6 +28831,60 @@
       "source_url": "https://t.me/Poemestic/8380",
       "status": "needs_review",
       "first_seen_at": "2026-12-21T18:59:23.417773+00:00"
+    },
+    {
+      "id": "8382",
+      "text": "من فقط تشنه‌ی خندیدن لب های توام،\nجان من، جان خودت، جان خدا قهر نکن. \n-محسن محمدی.",
+      "author": "",
+      "date": "2026-12-22T10:23:30+00:00",
+      "source_url": "https://t.me/Poemestic/8382",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-22T15:53:45.408869+00:00"
+    },
+    {
+      "id": "8383",
+      "text": "شعر می‌گویم ولی معشوقه‌ای در کار نیست\nآه! من دیوانه‌ام دیوانه بودن عار نیست\nخواستم چون مصرع اول تو را مخفی کنم\nباختم دل را، حقیقت قابل انکار نیست.\n-علیرضا هدایت.",
+      "author": "",
+      "date": "2026-12-22T11:40:06+00:00",
+      "source_url": "https://t.me/Poemestic/8383",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-22T15:53:45.408869+00:00"
+    },
+    {
+      "id": "8384",
+      "text": "اگه نمی‌خوای مستقیم بهش بگی «دلم برات تنگ شده»، یه تکست از اینجا واسش بفرست :\n@Missyou",
+      "author": "",
+      "date": "2026-12-22T12:31:54+00:00",
+      "source_url": "https://t.me/Poemestic/8384",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-22T15:53:45.408869+00:00"
+    },
+    {
+      "id": "8385",
+      "text": "دلتنگ نیستی نیا.",
+      "author": "",
+      "date": "2026-12-22T12:37:15+00:00",
+      "source_url": "https://t.me/Poemestic/8385",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-22T15:53:45.408869+00:00"
+    },
+    {
+      "id": "8386",
+      "text": "با خیال تو به سر بردن اگر هست گناه\nبا خبر باش که من غرق گناهم همه عمر.",
+      "author": "",
+      "date": "2026-12-22T12:48:09+00:00",
+      "source_url": "https://t.me/Poemestic/8386",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-22T15:53:45.408869+00:00"
+    },
+    {
+      "id": "8387",
+      "text": "هر شب عمرم به یادت اشک میریزم عزیز، \nبعد حافظ خوانی شب های یلدا، بیشتر.",
+      "author": "",
+      "date": "2026-12-22T13:00:01+00:00",
+      "source_url": "https://t.me/Poemestic/8387",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-22T15:53:45.408869+00:00"
     }
   ]
 }
