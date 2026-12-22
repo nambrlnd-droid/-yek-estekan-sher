@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-22T15:55:58.747013+00:00",
-  "fetched_this_run": 1124,
-  "archive_cursor": null,
-  "archive_pages_this_run": 56,
+  "updated_at": "2026-12-22T21:32:27.394377+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 2948,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -28885,6 +28885,42 @@
       "source_url": "https://t.me/Poemestic/8387",
       "status": "needs_review",
       "first_seen_at": "2026-12-22T15:53:45.408869+00:00"
+    },
+    {
+      "id": "8389",
+      "text": "از جهان مانده فقط جان که مرا ترک کند\nمن چنانم که محال است کسی درک کند‌.\n-متین‌ ‌شریفی‌.",
+      "author": "",
+      "date": "2026-12-22T19:33:03+00:00",
+      "source_url": "https://t.me/Poemestic/8389",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-22T21:29:02.404783+00:00"
+    },
+    {
+      "id": "8390",
+      "text": "کانفیگ نامحدود یک‌ماهه + تست رایگان :\nتک‌کاربره: 95 هزار تومان\nدوکاربره: 155 هزار تومان\nسه‌کاربره: 205 هزار تومان\n سفارش از ربات: \n🤖 @FAST_VPN_FAST_bot\nچنل:\n✈️ @fastvpn_A",
+      "author": "",
+      "date": "2026-12-22T20:01:13+00:00",
+      "source_url": "https://t.me/Poemestic/8390",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-22T21:29:02.404783+00:00"
+    },
+    {
+      "id": "8391",
+      "text": "در قید غمم، خاطر آزاد کجایی؟\nتنگ است دلم، قوت فریاد کجایی؟\n-حزین ‌لاهیجی.",
+      "author": "",
+      "date": "2026-12-22T20:12:01+00:00",
+      "source_url": "https://t.me/Poemestic/8391",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-22T21:29:02.404783+00:00"
+    },
+    {
+      "id": "8392",
+      "text": "آنکه یک عمر به شوق تو در این کوچه نشست\nحال وقتی به لب پنجره می‌آیی نیست.\n-فاضل نظری.",
+      "author": "",
+      "date": "2026-12-22T20:31:55+00:00",
+      "source_url": "https://t.me/Poemestic/8392",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-22T21:29:02.404783+00:00"
     }
   ]
 }
