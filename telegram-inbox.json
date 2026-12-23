@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-23T07:58:32.896409+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 2951,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-23T15:50:56.328262+00:00",
+  "fetched_this_run": 1133,
+  "archive_cursor": null,
+  "archive_pages_this_run": 56,
   "posts": [
     {
       "id": "1",
@@ -28930,6 +28930,78 @@
       "source_url": "https://t.me/Poemestic/8393",
       "status": "needs_review",
       "first_seen_at": "2026-12-23T01:46:43.580771+00:00"
+    },
+    {
+      "id": "8394",
+      "text": "دلم شکستی \nو عهد تو سنگدل\n نشکستم.\n- رشحه.",
+      "author": "",
+      "date": "2026-12-23T10:33:03+00:00",
+      "source_url": "https://t.me/Poemestic/8394",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-23T15:48:39.930290+00:00"
+    },
+    {
+      "id": "8395",
+      "text": "چه جورها که کشیدند بلبلان از دِی\nبه بوی آن‌ که دگر نوبهار بازآید.\n-حافظ.",
+      "author": "",
+      "date": "2026-12-23T10:56:59+00:00",
+      "source_url": "https://t.me/Poemestic/8395",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-23T15:48:39.930290+00:00"
+    },
+    {
+      "id": "8396",
+      "text": "در هر نفسم جان به هوای تو زند بال\nتا هر دمی ای جان به هوای تو بمیرم.\n-شهریار.",
+      "author": "",
+      "date": "2026-12-23T11:08:49+00:00",
+      "source_url": "https://t.me/Poemestic/8396",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-23T15:48:39.930290+00:00"
+    },
+    {
+      "id": "8397",
+      "text": "شرمنده اگه موزیکای اینجا روحتو زنده میکنه :\n@music",
+      "author": "",
+      "date": "2026-12-23T11:37:04+00:00",
+      "source_url": "https://t.me/Poemestic/8397",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-23T15:48:39.930290+00:00"
+    },
+    {
+      "id": "8398",
+      "text": "مهیار بغلم کن - ورژن در حد مرگ",
+      "author": "",
+      "date": "2026-12-23T11:40:23+00:00",
+      "source_url": "https://t.me/Poemestic/8398",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-23T15:48:39.930290+00:00"
+    },
+    {
+      "id": "8399",
+      "text": "ظاهر آرام مارا بنگر و بگذر\nکه ما در خویشتن صدها نبرد بی صدا داریم.",
+      "author": "",
+      "date": "2026-12-23T11:55:27+00:00",
+      "source_url": "https://t.me/Poemestic/8399",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-23T15:48:39.930290+00:00"
+    },
+    {
+      "id": "8400",
+      "text": "شاعرت در خلوتش پوسید اما بی‌خیالی\nلااقل شعر جدیدی، صبحتی، حرفی، سوالی.\n-عباس تافته.",
+      "author": "",
+      "date": "2026-12-23T14:26:48+00:00",
+      "source_url": "https://t.me/Poemestic/8400",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-23T15:48:39.930290+00:00"
+    },
+    {
+      "id": "8401",
+      "text": "ﮔﺮ ﺷﻮﺭ ﺟﻨﻮﻥ ﺑﻮﺩ، ﺑﻪ ﺩﯾﻮﺍﻧﻪ ﻧﺴﺎﺧﺖ\nﻭﺭ ﺗﺪﺑﯿﺮ ﻭ ﺧﺮﺩ، ﺑﻪ ﻓﺮﺯﺍﻧﻪ ﻧﺴﺎﺧﺖ\nﺧﻠﻘﯽ ﺑﻪ ﻏﺒﺎﺭ ﺯﻧﺪﮔﯽ ﺭﻓﺖ ﺑﻪ ﺧﺎﮎ\nﺑﺎ ﻃﺒﻊ ﮐﺴﯽ، ﻫﻮﺍﯼ ﺍﯾﻦ ﺧﺎﻧﻪ ﻧﺴﺎﺧﺖ.\n-بیدل دهلوی.",
+      "author": "",
+      "date": "2026-12-23T15:21:38+00:00",
+      "source_url": "https://t.me/Poemestic/8401",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-23T15:48:39.930290+00:00"
     }
   ]
 }
