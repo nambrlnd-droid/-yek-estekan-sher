@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-22T21:32:27.394377+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 2948,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-23T01:48:59.788023+00:00",
+  "fetched_this_run": 1132,
+  "archive_cursor": null,
+  "archive_pages_this_run": 56,
   "posts": [
     {
       "id": "1",
@@ -28921,6 +28921,15 @@
       "source_url": "https://t.me/Poemestic/8392",
       "status": "needs_review",
       "first_seen_at": "2026-12-22T21:29:02.404783+00:00"
+    },
+    {
+      "id": "8393",
+      "text": "اگه بیداری و بیکاری پستای قبلی چنلو بخون و با نگاهت خوشحالم کن :>",
+      "author": "",
+      "date": "2026-12-22T21:56:09+00:00",
+      "source_url": "https://t.me/Poemestic/8393",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-23T01:46:43.580771+00:00"
     }
   ]
 }

@@ -21081,6 +21081,16 @@ const incoming=[
     ],
     "author": "",
     "body": "هر شب عمرم به یادت اشک میریزم عزیز، \nبعد حافظ خوانی شب های یلدا، بیشتر."
+  },
+  {
+    "id": "telegram-8393",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "",
+    "body": "اگه بیداری و بیکاری پستای قبلی چنلو بخون و با نگاهت خوشحالم کن :>"
   }
 ];
 const norm=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}\u200c\u200e\u200fـ]/gu,'').toLowerCase();
