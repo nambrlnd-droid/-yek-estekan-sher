@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-24T16:33:53.953154+00:00",
-  "fetched_this_run": 1145,
-  "archive_cursor": null,
-  "archive_pages_this_run": 57,
+  "updated_at": "2026-12-24T21:39:40.289122+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 3028,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -29119,6 +29119,24 @@
       "source_url": "https://t.me/Poemestic/8451",
       "status": "needs_review",
       "first_seen_at": "2026-12-24T16:31:33.473494+00:00"
+    },
+    {
+      "id": "8452",
+      "text": "گر رسم زمانه است، همرنگ جهان بودن\nمن رنگ خودم باشم، رسوا شدنم بهتر\nاز ترس ملامت‌ها تغییر نخواهم کرد\nبر باور خود باشم، تنها شدنم بهتر.",
+      "author": "",
+      "date": "2026-12-24T16:41:34+00:00",
+      "source_url": "https://t.me/Poemestic/8452",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-24T21:36:18.026137+00:00"
+    },
+    {
+      "id": "8454",
+      "text": "بعد مرگم سنگ قبر قیمتی خواهم چکار؟\n دسته گل های قشنگ و زینتی خواهم چه کار؟\n خنده‌هایت را همین امروز می‌خواهم بخند\n بعد مرگم گریه و بی طاقتی خواهم چکار؟",
+      "author": "",
+      "date": "2026-12-24T20:43:05+00:00",
+      "source_url": "https://t.me/Poemestic/8454",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-24T21:36:18.026137+00:00"
     }
   ]
 }
