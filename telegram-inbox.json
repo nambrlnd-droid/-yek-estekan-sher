@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-25T09:06:08.083351+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 3028,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-25T16:38:51.832342+00:00",
+  "fetched_this_run": 1150,
+  "archive_cursor": null,
+  "archive_pages_this_run": 57,
   "posts": [
     {
       "id": "1",
@@ -29137,6 +29137,15 @@
       "source_url": "https://t.me/Poemestic/8454",
       "status": "needs_review",
       "first_seen_at": "2026-12-24T21:36:18.026137+00:00"
+    },
+    {
+      "id": "8455",
+      "text": "در قفس باشد پرنده، بال می‌خواهد چکار؟\nآدمی بی‌کس که باشد، مال می‌خواهد چکار؟\nبا حقیقت زندگی کردیم و غم شد عاقبت\nاین دروغ زندگانی، فال می‌خواهد چکار؟\nعمر ما رفت و کنار قبر ما گل کاشتند\nآدم مرده گلی هر سال می‌خواهد چکار؟",
+      "author": "",
+      "date": "2026-12-25T11:03:51+00:00",
+      "source_url": "https://t.me/Poemestic/8455",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-25T16:36:43.217772+00:00"
     }
   ]
 }
