@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-26T15:20:26.050250+00:00",
-  "fetched_this_run": 1156,
-  "archive_cursor": null,
-  "archive_pages_this_run": 57,
+  "updated_at": "2026-12-26T19:47:53.759244+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 3048,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -29227,6 +29227,15 @@
       "source_url": "https://t.me/Poemestic/8472",
       "status": "needs_review",
       "first_seen_at": "2026-12-26T15:18:23.327460+00:00"
+    },
+    {
+      "id": "8474",
+      "text": "وقتی حصار غربت من تنگ می‌شود\nهر لحظه بین عقل و دلم جنگ می‌شود\nاز بس فرار کرده‌ام از خویشِ خویشتن\nگاهی دلم برای خودم تنگ می‌شود.\n-محمدعلی بهمنی.",
+      "author": "",
+      "date": "2026-12-26T17:36:39+00:00",
+      "source_url": "https://t.me/Poemestic/8474",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-26T19:44:06.615404+00:00"
     }
   ]
 }
