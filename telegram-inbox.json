@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-26T19:47:53.759244+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 3048,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-26T23:06:56.300322+00:00",
+  "fetched_this_run": 1161,
+  "archive_cursor": null,
+  "archive_pages_this_run": 58,
   "posts": [
     {
       "id": "1",
@@ -29236,6 +29236,24 @@
       "source_url": "https://t.me/Poemestic/8474",
       "status": "needs_review",
       "first_seen_at": "2026-12-26T19:44:06.615404+00:00"
+    },
+    {
+      "id": "8475",
+      "text": "«دُژَم» \nکلمه فارسی اصیل؛ یعنی کسی که هم‌زمان \nخشمگین و غمگینه و دلتنگه.\nاینم چنل رسمیش :\nDozham ‌✅",
+      "author": "",
+      "date": "2026-12-26T19:47:16+00:00",
+      "source_url": "https://t.me/Poemestic/8475",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-26T23:04:57.234077+00:00"
+    },
+    {
+      "id": "8476",
+      "text": "گفته بودی درد و دل کن گاه با هم‌صحبتی\nکو رفیق رازداری؟ کو دل پرطاقتی؟\nشمع وقتی داستانم را شنید آتش گرفت\nشرح حالم را اگر نشنیده باشی راحتی.\n-فاضل نظری.",
+      "author": "",
+      "date": "2026-12-26T19:58:01+00:00",
+      "source_url": "https://t.me/Poemestic/8476",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-26T23:04:57.234077+00:00"
     }
   ]
 }
