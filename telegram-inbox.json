@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-26T08:44:21.033788+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 3043,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-26T15:20:26.050250+00:00",
+  "fetched_this_run": 1156,
+  "archive_cursor": null,
+  "archive_pages_this_run": 57,
   "posts": [
     {
       "id": "1",
@@ -29191,6 +29191,42 @@
       "source_url": "https://t.me/Poemestic/8466",
       "status": "needs_review",
       "first_seen_at": "2026-12-25T21:38:32.791863+00:00"
+    },
+    {
+      "id": "8467",
+      "text": "قایقِ قسمت اگر دور کند از تو مرا\nرود را سمت تو برعکس شنا خواهم کرد.\n-امیر سهرابی.",
+      "author": "",
+      "date": "2026-12-26T12:07:37+00:00",
+      "source_url": "https://t.me/Poemestic/8467",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-26T15:18:23.327460+00:00"
+    },
+    {
+      "id": "8468",
+      "text": "مادر من کرده معنا واژه‌ای چون مرد را\nمی‌کشد بیرون به مهرش از وجودم درد را\nکل دنیا پشت گرداند به من، دشمن شود\nهست آغوشش پناهی تا ابد این طرد را.\n-نیما ایرانمهر.",
+      "author": "",
+      "date": "2026-12-26T12:18:52+00:00",
+      "source_url": "https://t.me/Poemestic/8468",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-26T15:18:23.327460+00:00"
+    },
+    {
+      "id": "8471",
+      "text": "مهربان باش که این عمر گران می‌گذرد\nقدر این لحظه بدان چرخ زمان می‌گذرد\nبر لبی گل بنشان دست فقیری تو بگیر\nهرچه با هر که کنی، بر تو همان می‌گذرد.",
+      "author": "",
+      "date": "2026-12-26T12:52:43+00:00",
+      "source_url": "https://t.me/Poemestic/8471",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-26T15:18:23.327460+00:00"
+    },
+    {
+      "id": "8472",
+      "text": "مبر ز موی سپیدم گمان به عمر دراز\nجوان ز حادثه‌ای پیر می‌شود گاهی.",
+      "author": "",
+      "date": "2026-12-26T14:40:30+00:00",
+      "source_url": "https://t.me/Poemestic/8472",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-26T15:18:23.327460+00:00"
     }
   ]
 }
