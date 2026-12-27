@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-27T16:43:21.597143+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 3062,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-27T21:05:08.857093+00:00",
+  "fetched_this_run": 1170,
+  "archive_cursor": null,
+  "archive_pages_this_run": 58,
   "posts": [
     {
       "id": "1",
@@ -29317,6 +29317,15 @@
       "source_url": "https://t.me/Poemestic/8484",
       "status": "needs_review",
       "first_seen_at": "2026-12-27T16:39:13.197733+00:00"
+    },
+    {
+      "id": "8485",
+      "text": "آن سست وفا که یار دل‌سخت من است\nشمع دگران و آتشِ رخت من است\nای با همه کس به صلح و با ما به خلاف\nجرم از تو نباشد گنه از بخت من است.\n-سعدی.",
+      "author": "",
+      "date": "2026-12-27T17:50:27+00:00",
+      "source_url": "https://t.me/Poemestic/8485",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-27T21:02:52.147161+00:00"
     }
   ]
 }
