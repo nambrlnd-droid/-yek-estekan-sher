@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-28T19:07:04.590736+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 3069,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-29T02:27:05.358514+00:00",
+  "fetched_this_run": 1174,
+  "archive_cursor": null,
+  "archive_pages_this_run": 58,
   "posts": [
     {
       "id": "1",
@@ -29380,6 +29380,15 @@
       "source_url": "https://t.me/Poemestic/8491",
       "status": "needs_review",
       "first_seen_at": "2026-12-28T19:03:01.363434+00:00"
+    },
+    {
+      "id": "8492",
+      "text": "آن همه خورشید ها که در من می‌سوخت،\nچشمه‌ی اندوه شد ز چشم ترم ریخت\nکاخ امیدی که برده بودم تا ماه،\nآه که آوار غم شد و به سرم ریخت.\n-فریدون مشیری.",
+      "author": "",
+      "date": "2026-12-28T19:09:01+00:00",
+      "source_url": "https://t.me/Poemestic/8492",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-29T02:24:59.302770+00:00"
     }
   ]
 }
