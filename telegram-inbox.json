@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-29T18:05:34.903572+00:00",
-  "fetched_this_run": 1173,
-  "archive_cursor": null,
-  "archive_pages_this_run": 58,
+  "updated_at": "2026-12-29T23:45:14.040833+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 3090,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -29461,6 +29461,51 @@
       "source_url": "https://t.me/Poemestic/8500",
       "status": "needs_review",
       "first_seen_at": "2026-12-29T18:03:26.600465+00:00"
+    },
+    {
+      "id": "8501",
+      "text": "اگه شبا با هندزفری خوابت ميبره به آهنگای اینجا نیاز داری :\n@MidnightPlaylist 💙",
+      "author": "",
+      "date": "2026-12-29T18:54:21+00:00",
+      "source_url": "https://t.me/Poemestic/8501",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-29T23:41:16.689038+00:00"
+    },
+    {
+      "id": "8502",
+      "text": "امشب ترسیدم ازت - ورژن درحد مرگ",
+      "author": "",
+      "date": "2026-12-29T18:58:22+00:00",
+      "source_url": "https://t.me/Poemestic/8502",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-29T23:41:16.689038+00:00"
+    },
+    {
+      "id": "8503",
+      "text": "یار رفت از دیده لیکن روز و شب در خاطر است\nگر به صورت غایب است اما به معنی حاضر است.\n-جامی.",
+      "author": "",
+      "date": "2026-12-29T19:09:01+00:00",
+      "source_url": "https://t.me/Poemestic/8503",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-29T23:41:16.689038+00:00"
+    },
+    {
+      "id": "8504",
+      "text": "باید خریدارم شوی تا من خریدارت شوم\n وز جان و دل یارم شوی تا عاشق زارت شوم\n من نیستم چون دیگران بازیچه بازیگران\n اول به دام آرم تورا وانگه گرفتارت شوم.\n-رهی معیری.",
+      "author": "",
+      "date": "2026-12-29T19:41:36+00:00",
+      "source_url": "https://t.me/Poemestic/8504",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-29T23:41:16.689038+00:00"
+    },
+    {
+      "id": "8505",
+      "text": "قضاوت می‌کنی ما را، قضاوت می‌شوی روزی\n مَسوزان سینه ما را، که روزی هم تو می‌سوزی.",
+      "author": "",
+      "date": "2026-12-29T21:14:37+00:00",
+      "source_url": "https://t.me/Poemestic/8505",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-29T23:41:16.689038+00:00"
     }
   ]
 }

@@ -21571,6 +21571,36 @@ const incoming=[
     ],
     "author": "حسین منزوی",
     "body": "ز تمام بودنی‌ها، تو همین از آنِ من باش\nکه به غیرِ با تو بودن، دلم ارزو ندارد."
+  },
+  {
+    "id": "telegram-8501",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "",
+    "body": "اگه شبا با هندزفری خوابت ميبره به آهنگای اینجا نیاز داری :\n@MidnightPlaylist 💙"
+  },
+  {
+    "id": "telegram-8503",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "جامی",
+    "body": "یار رفت از دیده لیکن روز و شب در خاطر است\nگر به صورت غایب است اما به معنی حاضر است."
+  },
+  {
+    "id": "telegram-8505",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "",
+    "body": "قضاوت می‌کنی ما را، قضاوت می‌شوی روزی\n مَسوزان سینه ما را، که روزی هم تو می‌سوزی."
   }
 ];
 const norm=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}\u200c\u200e\u200fـ]/gu,'').toLowerCase();
