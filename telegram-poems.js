@@ -21601,6 +21601,16 @@ const incoming=[
     ],
     "author": "",
     "body": "قضاوت می‌کنی ما را، قضاوت می‌شوی روزی\n مَسوزان سینه ما را، که روزی هم تو می‌سوزی."
+  },
+  {
+    "id": "telegram-8506",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "",
+    "body": "در خواب دیدمت که به مَزار من آمدی،\nدر حیرتم که در تنِ من جان چه می‌کند؟"
   }
 ];
 const norm=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}\u200c\u200e\u200fـ]/gu,'').toLowerCase();

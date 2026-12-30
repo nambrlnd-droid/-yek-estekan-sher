@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-30T03:47:11.295803+00:00",
-  "fetched_this_run": 1186,
-  "archive_cursor": null,
-  "archive_pages_this_run": 59,
+  "updated_at": "2026-12-30T11:23:55.570836+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 3091,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -29506,6 +29506,15 @@
       "source_url": "https://t.me/Poemestic/8505",
       "status": "needs_review",
       "first_seen_at": "2026-12-29T23:41:16.689038+00:00"
+    },
+    {
+      "id": "8506",
+      "text": "در خواب دیدمت که به مَزار من آمدی،\nدر حیرتم که در تنِ من جان چه می‌کند؟",
+      "author": "",
+      "date": "2026-12-30T10:08:48+00:00",
+      "source_url": "https://t.me/Poemestic/8506",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-30T11:20:17.543085+00:00"
     }
   ]
 }
