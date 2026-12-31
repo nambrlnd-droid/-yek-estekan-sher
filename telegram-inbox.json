@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-30T18:45:35.393691+00:00",
-  "fetched_this_run": 1187,
-  "archive_cursor": null,
-  "archive_pages_this_run": 59,
+  "updated_at": "2026-12-31T00:11:09.747071+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 3122,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -29569,6 +29569,15 @@
       "source_url": "https://t.me/Poemestic/8513",
       "status": "needs_review",
       "first_seen_at": "2026-12-30T18:43:21.228251+00:00"
+    },
+    {
+      "id": "8516",
+      "text": "بغلت گرم و دل کوچک من سرمایی‌‌ست،\nزیر پیراهنت ای کاش برایم جا بود.",
+      "author": "",
+      "date": "2026-12-30T21:31:57+00:00",
+      "source_url": "https://t.me/Poemestic/8516",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-31T00:07:09.080601+00:00"
     }
   ]
 }
