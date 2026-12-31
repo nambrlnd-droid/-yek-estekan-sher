@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2026-12-31T14:59:16.511183+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 3141,
-  "archive_pages_this_run": 100,
+  "updated_at": "2026-12-31T21:26:29.655423+00:00",
+  "fetched_this_run": 1196,
+  "archive_cursor": null,
+  "archive_pages_this_run": 59,
   "posts": [
     {
       "id": "1",
@@ -29632,6 +29632,33 @@
       "source_url": "https://t.me/Poemestic/8522",
       "status": "needs_review",
       "first_seen_at": "2026-12-31T14:55:13.338565+00:00"
+    },
+    {
+      "id": "8523",
+      "text": "شعرای مولانا، سعدی، شهریار، فروغ، خیام، حافظ، فاضل نظری، فریدون مشیری، ابتهاج، صائب تبریزی، سهراب سپهری، شاملو، شفیعی کدکنی، سنایی، رودکی، وحشی بافقی :\n@Shear",
+      "author": "",
+      "date": "2026-12-31T19:42:36+00:00",
+      "source_url": "https://t.me/Poemestic/8523",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-31T21:24:29.868275+00:00"
+    },
+    {
+      "id": "8524",
+      "text": "شک ندارم یار من سررشته‌اش موسیقی است\nبس که با احوال من ساز مخالف می‌زند.",
+      "author": "",
+      "date": "2026-12-31T20:16:48+00:00",
+      "source_url": "https://t.me/Poemestic/8524",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-31T21:24:29.868275+00:00"
+    },
+    {
+      "id": "8525",
+      "text": "گر نیمه شبی مست در آغوش من افتد،\nچندان به لبش بوسه زنم کَز سخن افتد.",
+      "author": "",
+      "date": "2026-12-31T21:24:13+00:00",
+      "source_url": "https://t.me/Poemestic/8525",
+      "status": "needs_review",
+      "first_seen_at": "2026-12-31T21:24:29.868275+00:00"
     }
   ]
 }
