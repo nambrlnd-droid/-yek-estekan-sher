@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2027-01-01T09:50:50.688663+00:00",
-  "fetched_this_run": 1197,
-  "archive_cursor": null,
-  "archive_pages_this_run": 59,
+  "updated_at": "2027-01-01T18:18:21.368590+00:00",
+  "fetched_this_run": 2020,
+  "archive_cursor": 3149,
+  "archive_pages_this_run": 100,
   "posts": [
     {
       "id": "1",
@@ -29659,6 +29659,24 @@
       "source_url": "https://t.me/Poemestic/8525",
       "status": "needs_review",
       "first_seen_at": "2026-12-31T21:24:29.868275+00:00"
+    },
+    {
+      "id": "8526",
+      "text": "قرن ها بعد اگر قبرِ مرا نبش کنند،\nکفنی نیست، تنی نیست، ولی بوی تو هست.",
+      "author": "",
+      "date": "2027-01-01T10:11:05+00:00",
+      "source_url": "https://t.me/Poemestic/8526",
+      "status": "needs_review",
+      "first_seen_at": "2027-01-01T18:14:23.049834+00:00"
+    },
+    {
+      "id": "8527",
+      "text": "به که بسپارمت ای خاک به بادت ندهند؟\nبه که بسپارمت ای خانه که ویران نشوی؟",
+      "author": "",
+      "date": "2027-01-01T13:08:08+00:00",
+      "source_url": "https://t.me/Poemestic/8527",
+      "status": "needs_review",
+      "first_seen_at": "2027-01-01T18:14:23.049834+00:00"
     }
   ]
 }
