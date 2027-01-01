@@ -21721,6 +21721,16 @@ const incoming=[
     ],
     "author": "",
     "body": "گر نیمه شبی مست در آغوش من افتد،\nچندان به لبش بوسه زنم کَز سخن افتد."
+  },
+  {
+    "id": "telegram-8530",
+    "section": "poems",
+    "tags": [
+      0,
+      0
+    ],
+    "author": "",
+    "body": "کد ‌تخفیف Diaco هم براتون گذاشتن."
   }
 ];
 const norm=s=>String(s||'').normalize('NFKC').replace(/[\s\p{P}\p{S}\u200c\u200e\u200fـ]/gu,'').toLowerCase();

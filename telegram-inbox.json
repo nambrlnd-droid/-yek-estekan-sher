@@ -1,9 +1,9 @@
 {
   "channel": "Poemestic",
-  "updated_at": "2027-01-01T18:18:21.368590+00:00",
-  "fetched_this_run": 2020,
-  "archive_cursor": 3149,
-  "archive_pages_this_run": 100,
+  "updated_at": "2027-01-01T23:49:38.223724+00:00",
+  "fetched_this_run": 1199,
+  "archive_cursor": null,
+  "archive_pages_this_run": 59,
   "posts": [
     {
       "id": "1",
@@ -29677,6 +29677,33 @@
       "source_url": "https://t.me/Poemestic/8527",
       "status": "needs_review",
       "first_seen_at": "2027-01-01T18:14:23.049834+00:00"
+    },
+    {
+      "id": "8528",
+      "text": "مثل اینکه نت داره ملی میشه دوستان،  اینجارو داشته باشید خودم ازشون خرید میکنم قیمتاشون بسیار پایینه و نتم به خوبی وصله باهاشون  :\nچنلشون : @ConfigRoomVPN ✈️\nرباتشون : @cryngvpn_bot 🔑",
+      "author": "",
+      "date": "2027-01-01T23:25:21+00:00",
+      "source_url": "https://t.me/Poemestic/8528",
+      "status": "needs_review",
+      "first_seen_at": "2027-01-01T23:47:40.275178+00:00"
+    },
+    {
+      "id": "8529",
+      "text": "گفتم براتون تست رایگانم بذارن که با خیال راحت خرید‌ کنید.",
+      "author": "",
+      "date": "2027-01-01T23:27:04+00:00",
+      "source_url": "https://t.me/Poemestic/8529",
+      "status": "needs_review",
+      "first_seen_at": "2027-01-01T23:47:40.275178+00:00"
+    },
+    {
+      "id": "8530",
+      "text": "کد ‌تخفیف Diaco هم براتون گذاشتن.",
+      "author": "",
+      "date": "2027-01-01T23:37:41+00:00",
+      "source_url": "https://t.me/Poemestic/8530",
+      "status": "needs_review",
+      "first_seen_at": "2027-01-01T23:47:40.275178+00:00"
     }
   ]
 }
